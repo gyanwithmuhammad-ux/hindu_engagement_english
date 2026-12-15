@@ -15,9 +15,9 @@
   --moss-soft:    #888a5a;   /* #names gradient middle */
 
   /* ---------- Moss green ---------- */
-  --moss-light:   #898d52;   /* button gradient start */
-  --moss:         #797a40;   /* main accent */
-  --moss-dark:    #4a5a2e;   /* button gradient end */
+  --moss-light:  #b98a3e;   /* button gradient start 160deg, #e8c98b, #b98a3e 50%, #f1dba8) */
+  --moss:         #e8c98b;   /* main accent */
+  --moss-dark:    #f1dba8;   /* button gradient end */
 
   /* ---------- Rosy brown ---------- */
   --rosy-mist:    #ecdcd5;   /* soft rosy background tint */
